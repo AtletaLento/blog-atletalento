@@ -1,0 +1,155 @@
+.editorial-site {
+  background: $background-color;
+  font-size: clamp(18px, 1rem + 0.3vw, 21px);
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.editorial-shell {
+  width: calc(100% - 40px);
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.editorial-main {
+  flex: 1 0 auto;
+  padding: clamp(3rem, 9vw, 6rem) 0;
+  min-width: 0;
+}
+
+.editorial-masthead,
+.editorial-footer {
+  border-color: $border-color;
+  border-style: solid;
+  border-width: 0;
+  font-size: 0.88em;
+}
+
+.editorial-masthead {
+  border-bottom-width: 1px;
+}
+
+.editorial-masthead-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: 2rem;
+  row-gap: 0.35rem;
+  padding-block: 0.9rem;
+}
+
+.editorial-masthead ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.editorial-masthead a,
+.editorial-posts a {
+  color: $text-color;
+  text-decoration: none;
+
+  &:hover,
+  &[aria-current="page"]:not(.editorial-brand) {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+}
+
+.editorial-brand {
+  font-size: 1.14em;
+  font-weight: bold;
+}
+
+.editorial-site a:focus-visible {
+  outline: 2px solid $primary-color;
+  outline-offset: 4px;
+}
+
+.editorial-heading {
+  margin-bottom: clamp(1.75rem, 6vw, 3rem);
+}
+
+.editorial-heading h1 {
+  margin: 0;
+  font-size: clamp(2.1rem, 5vw, 3.2rem);
+  font-weight: normal;
+  letter-spacing: -0.035em;
+}
+
+.editorial-heading--home {
+  margin-bottom: clamp(3rem, 9vw, 5rem);
+  text-align: center;
+
+  h1 {
+    font-size: clamp(3rem, 9vw, 5.4rem);
+  }
+
+  p {
+    margin: 0.75rem 0 0;
+    font-style: italic;
+  }
+}
+
+.editorial-section-title {
+  margin: 0 0 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid $border-color;
+  font-size: 1.25em;
+  font-weight: normal;
+}
+
+.editorial-posts {
+  margin: 0 0 2rem;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.15rem 1.5rem;
+    padding: 0.65rem 0;
+    border-bottom: 1px solid $border-color;
+  }
+
+  a {
+    flex: 1 1 16rem;
+    min-width: 0;
+  }
+}
+
+.editorial-date {
+  color: $link-color;
+  font-size: 0.83em;
+}
+
+.editorial-heading .editorial-date {
+  display: block;
+  margin-top: 0.75rem;
+}
+
+.editorial-footer {
+  border-top-width: 1px;
+
+  p {
+    margin: 0;
+    padding-block: 1rem;
+  }
+}
+
+.editorial-site .page__content {
+  pre, table {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  h2 {
+    font-weight: normal;
+  }
+}

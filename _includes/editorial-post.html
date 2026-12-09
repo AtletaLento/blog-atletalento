@@ -1,0 +1,5 @@
+{% assign entry = include.post %}
+<li>
+  <a href="{{ entry.url | relative_url }}">{{ entry.title | markdownify | strip_html | strip }}</a>
+  {% include editorial-date.html date=entry.date %}
+</li>

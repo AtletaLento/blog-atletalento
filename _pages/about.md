@@ -1,34 +1,21 @@
 ---
 layout: single
-title: "Chi sono"
+title: Su di me
 permalink: /chi-sono/
-author_profile: true
 ---
 
-Spero di non cedere mai alla tentazione dell’articolo che ruba attenzione.
-Quello scritto per essere breve, leggibile da tutti, accattivante — ma che alla fine non lascia nulla.
+Mi chiamo Michele Dalla Piazza. Sono laureato in Scienze Motorie e mi occupo di fisiologia dell'esercizio e biomeccanica applicate al ciclismo.
 
-Questo pensiero lo dedico a un amico giornalista, che ogni giorno combatte la disinformazione, e scrive sempre in quel sottile filo tra l'attirare attenzione ed essere veramente informativo. Ad un'amico direttore sportivo che stimo profondamente: uno dei pochi che sanno ascoltare, riflettere e dire ciò che pensano con garbo.
-A entrambi devo parte della mia ispirazione, di questo progetto, perché mi hanno ricordato che la scrittura è una forma di vera umanità e responsabilità.
+Amo i metodi classici, la solidità delle conoscenze costruite nel tempo e la possibilità di esplorare nuove idee e tecnologie.
 
-Scrivo perché sento il bisogno di farlo.
-Scrivo lentamente, senza voler gareggiare con il rumore là fuori.
-Scrivo di ciclismo e di sport, ma anche di biomeccanica, fisiologia, metodo, mente, alimentazione.
-Scrivo ispirandomi a pensatori come Cal Newport, Massimo Pigliucci, Adam Grant, Garry Kasparov, Alessandro Baricco — voci lontane dallo sport, ma vicine al cuore umano.
+## Perché Atleta Lento
 
-In un’epoca in cui la concentrazione sta scomparendo e la gara a rubare attenzione è diventata tossica, ho scelto la via opposta:
-quella dell’atleta lento.
-Della scrittura lenta.
-Della costruzione paziente di senso.
+Atle**ta Lento**. Un piccolo gioco di parole che nasconde il talento.
 
-Questo blog non salverà il mondo, ma può — forse — restituire qualcosa.
-Idee, strumenti, spunti per atleti, allenatori, autodidatti, studiosi, giornalisti, praticanti.
-Per quanto sia in mio potere, vorrei aiutarvi a sviluppare uno sguardo più razionale e critico su ciò che lo sport propone.
-E soprattutto, a riscoprirne la bellezza — una bellezza che, seppur filtrata da numeri e strumenti tecnologici, resta profondamente umana.
-Perché l’asticella si alza… ma anche la gioia di raggiungerla.
+La lentezza, in questo spazio, non riguarda la prestazione atletica, ma il modo di coltivare la conoscenza: osservare, studiare, interrogarsi e lasciare alle idee il tempo di maturare.
 
-Lentamente.
+Il blog nasce dal piacere della curiosità scientifica e dal desiderio di approfondire argomenti attraverso la scrittura.
 
-**Michele Dalla Piazza**
+Senza calendari editoriali, strategie SEO o particolari ambizioni di visibilità.
 
-Un atleta lento che osserva e scrive. Questo blog è il mio modo di restituire qualcosa, a un mondo che mi sta dando tanto.
+Semplicemente, il piacere di scrivere e di imparare.

@@ -1,0 +1,41 @@
+---
+---
+
+<!doctype html>
+{% include copyright.html %}
+<html lang="{{ site.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include seo.html %}
+    <link rel="alternate" type="application/rss+xml" href="{{ '/rss.xml' | relative_url }}" title="{{ site.title | escape }}">
+    <link rel="alternate" type="application/atom+xml" href="{{ '/feed.xml' | relative_url }}" title="{{ site.title | escape }} (Atom)">
+    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+    {% include head/custom.html %}
+  </head>
+  <body class="editorial-site layout--{{ page.layout | escape }}">
+    <a class="screen-reader-shortcut" href="#contenuto">Vai al contenuto</a>
+    <header class="editorial-masthead">
+      <div class="editorial-shell editorial-masthead-inner">
+        <a class="editorial-brand" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ site.title | escape }}</a>
+        <nav aria-label="Navigazione principale">
+          <ul>
+            {% for item in site.data.navigation.main %}
+              <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a></li>
+            {% endfor %}
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenuto" class="editorial-shell editorial-main" tabindex="-1">
+      {{ content }}
+    </main>
+
+    <footer class="editorial-footer">
+      <div class="editorial-shell">
+        <p>© {{ site.name | escape }} · Blog personale</p>
+      </div>
+    </footer>
+  </body>
+</html>

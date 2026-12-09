@@ -1,6 +1,24 @@
 ---
-layout: home
-author_profile: true
+layout: editoriale
 ---
 
-<p>Benvenuto sul mio blog personale.</p>
+<header class="editorial-heading editorial-heading--home">
+  <h1>{{ site.title | escape }}</h1>
+  <p>{{ site.subtitle | escape }}</p>
+</header>
+
+<section aria-labelledby="ultimi-articoli">
+  <h2 id="ultimi-articoli" class="editorial-section-title">Ultimi articoli</h2>
+  {% if site.posts.size > 0 %}
+    <ul class="editorial-posts">
+      {% for post in site.posts limit: 5 %}
+        {% include editorial-post.html post=post %}
+      {% endfor %}
+    </ul>
+    {% if site.posts.size > 5 %}
+      <p><a href="{{ '/archivio/' | relative_url }}">Tutti gli articoli</a></p>
+    {% endif %}
+  {% else %}
+    <p>Non ci sono ancora articoli pubblicati.</p>
+  {% endif %}
+</section>

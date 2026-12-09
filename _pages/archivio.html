@@ -1,0 +1,23 @@
+---
+layout: editoriale
+title: Archivio
+permalink: /archivio/
+---
+
+<header class="editorial-heading">
+  <h1>{{ page.title | escape }}</h1>
+</header>
+
+{% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% for year in years %}
+  <section aria-labelledby="anno-{{ year.name }}">
+    <h2 class="editorial-section-title" id="anno-{{ year.name }}">{{ year.name }}</h2>
+    <ul class="editorial-posts">
+      {% for post in year.items %}
+        {% include editorial-post.html post=post %}
+      {% endfor %}
+    </ul>
+  </section>
+{% else %}
+  <p>Non ci sono ancora articoli pubblicati.</p>
+{% endfor %}
