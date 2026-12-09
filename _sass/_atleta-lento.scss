@@ -1,6 +1,6 @@
 .editorial-site {
   background: $background-color;
-  font-size: clamp(18px, 1rem + 0.3vw, 21px);
+  font-size: clamp(18px, calc(1rem + 0.3vw), 21px);
   line-height: 1.65;
   overflow-wrap: anywhere;
 }
