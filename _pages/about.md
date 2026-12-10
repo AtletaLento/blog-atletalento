@@ -30,7 +30,4 @@ Atleta Lento nasce dal desiderio di coltivare la
 curiosità scientifica attraverso la lettura, 
 lo studio e la scrittura.
 
-Senza calendari editoriali, strategie SEO o 
-particolari ambizioni di visibilità.
-
 Semplicemente, il piacere di scrivere e di imparare.
