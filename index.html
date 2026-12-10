@@ -3,7 +3,7 @@ layout: editoriale
 ---
 
 <header class="editorial-heading editorial-heading--home">
-  <h1>{{ site.title | escape }}</h1>
+  <h1>{% if site.title == 'Atleta Lento' %}<span class="editorial-title-accent">Atle</span>{{ site.title | remove_first: 'Atle' | escape }}{% else %}{{ site.title | escape }}{% endif %}</h1>
   <p>{{ site.subtitle | escape }}</p>
 </header>
 
